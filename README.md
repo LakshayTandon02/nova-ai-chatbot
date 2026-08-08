@@ -4,357 +4,435 @@
   <img src="https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python" alt="Python">
   <img src="https://img.shields.io/badge/Streamlit-Framework-red?style=for-the-badge&logo=streamlit" alt="Streamlit">
   <img src="https://img.shields.io/badge/Mistral-LLM-orange?style=for-the-badge" alt="Mistral">
-  <img src="https://img.shields.io/badge/GenAI-Project-purple?style=for-the-badge" alt="Generative AI">
+  <img src="https://img.shields.io/badge/Generative%20AI-Project-purple?style=for-the-badge" alt="Generative AI">
 </p>
 
 <p align="center">
-  <b>A professional conversational AI assistant powered by Mistral LLM and built with Python + Streamlit.</b>
+  <strong>A professional conversational AI assistant powered by Mistral LLM and built with Python & Streamlit.</strong>
 </p>
 
 <p align="center">
-  💬 Chat Memory &nbsp;•&nbsp;
-  🧠 System Prompt &nbsp;•&nbsp;
-  ⚡ Streaming &nbsp;•&nbsp;
-  🎨 Custom UI &nbsp;•&nbsp;
-  🔐 Secure API Configuration
+  💬 Chat Memory &nbsp; • &nbsp;
+  🧠 System Prompt &nbsp; • &nbsp;
+  ⚡ Streaming Responses &nbsp; • &nbsp;
+  🎨 Custom UI &nbsp; • &nbsp;
+  🔐 Secure API Integration
+</p>
+
+<p align="center">
+  <a href="https://nova-ai-chatbot-he44a355zge2apdjbzwvrm.streamlit.app/">
+    🚀 <strong>Live Demo</strong>
+  </a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/LakshayTandon02/nova-ai-chatbot">
+    💻 <strong>GitHub Repository</strong>
+  </a>
 </p>
 
 ---
 
-## 📸 Project Preview
+## 🌐 Live Demo
 
-> Add your application screenshots inside an `assets` folder and update the paths below.
+🚀 **Try Nova AI:**  
+https://nova-ai-chatbot-he44a355zge2apdjbzwvrm.streamlit.app/
 
-### 🖥️ Main Chat Interface
+💻 **Source Code:**  
+https://github.com/LakshayTandon02/nova-ai-chatbot
 
-<p align="center">
-  <img src="assets/nova-ai-home.png" alt="Nova AI Chat Interface" width="850">
-</p>
-
-### 💬 Conversational Memory
-
-<p align="center">
-  <img src="assets/chat-memory.png" alt="Nova AI Chat Memory" width="850">
-</p>
-
-### ⚙️ Settings & Sidebar
-
-<p align="center">
-  <img src="assets/sidebar.png" alt="Nova AI Sidebar" width="850">
-</p>
+Nova AI is deployed using **Streamlit Community Cloud** and can be accessed directly from the browser.
 
 ---
 
-# 🚀 Overview
+## 📌 Overview
 
-**Nova AI** is a conversational Generative AI application that allows users to interact with a Large Language Model through a clean, responsive web interface.
+**Nova AI** is a conversational Generative AI chatbot built using **Python, Streamlit, and Mistral LLM**.
 
-The application uses the **Mistral Large LLM** through the Mistral API and provides conversational memory, system-level instructions, streaming responses, error handling, and a custom Streamlit interface.
+The application provides a ChatGPT-style conversational experience where users can ask questions, continue conversations, and receive AI-generated responses while maintaining conversation context during the current session.
 
-The project was built to understand the fundamentals of **LLM application development** rather than simply using a pre-built chatbot framework.
-
----
-
-# ✨ Features
-
-| Feature              | Description                                                  |
-| -------------------- | ------------------------------------------------------------ |
-| 🤖 Mistral LLM       | Uses Mistral Large for AI-powered responses                  |
-| 💬 Chat Interface    | Clean ChatGPT-style conversational interface                 |
-| 🧠 Chat Memory       | Maintains conversation context using Streamlit Session State |
-| 🎯 System Prompt     | Controls assistant behavior and response style               |
-| ⚡ Streaming          | Displays responses progressively for a better UX             |
-| 🎨 Custom UI         | Custom CSS and responsive Streamlit layout                   |
-| 🗑️ Clear Chat       | Reset conversation with one click                            |
-| 🔐 Secure API Key    | API credentials stored using environment variables           |
-| 🛡️ Error Handling   | Handles API and runtime errors gracefully                    |
-| 📱 Responsive Layout | Wide layout designed for comfortable conversations           |
+The project was built to understand the fundamentals of modern **LLM application development**, including API integration, prompt engineering, system prompts, message roles, conversation memory, streaming responses, secure API configuration, error handling, and cloud deployment.
 
 ---
 
-# 🏗️ Architecture
+## ✨ Features
 
-```text
-                    ┌──────────────────────┐
-                    │      User            │
-                    │  Enters a Message    │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │    Streamlit UI      │
-                    │   Chat Interface     │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │    Session State     │
-                    │    Chat History      │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │    System Prompt     │
-                    │ + Conversation       │
-                    │      Context         │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │     Mistral API      │
-                    │  Mistral Large LLM   │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │   Generated Answer   │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │  Display Response    │
-                    │ + Save to History    │
-                    └──────────────────────┘
-```
+| Feature | Description |
+|---|---|
+| 🤖 Mistral LLM | AI-powered responses using Mistral Large |
+| 💬 Conversational Chat | ChatGPT-style conversational interface |
+| 🧠 Chat Memory | Maintains conversation context during the session |
+| 🎯 System Prompt | Controls AI behavior and response style |
+| ⚡ Streaming Responses | Progressive response generation |
+| 🎨 Custom UI | Professional Streamlit interface |
+| 🗑️ Clear Conversation | Reset the current conversation |
+| 🔐 Secure API Key | Environment variables and Streamlit Secrets |
+| 🛡️ Error Handling | Handles API and runtime errors |
+| 🌐 Live Deployment | Deployed using Streamlit Community Cloud |
 
 ---
 
-# 🧠 How Chat Memory Works
+## 🏗️ Architecture
 
-Nova AI maintains conversation context using Streamlit's `session_state`.
+<pre>
+                         ┌───────────────────┐
+                         │       USER        │
+                         │  Enters Message   │
+                         └─────────┬─────────┘
+                                   │
+                                   ▼
+                         ┌───────────────────┐
+                         │   STREAMLIT UI    │
+                         │   Chat Interface  │
+                         └─────────┬─────────┘
+                                   │
+                                   ▼
+                         ┌───────────────────┐
+                         │   SESSION STATE   │
+                         │   Chat History    │
+                         └─────────┬─────────┘
+                                   │
+                                   ▼
+                         ┌───────────────────┐
+                         │  SYSTEM PROMPT   │
+                         │        +          │
+                         │ Conversation Data │
+                         └─────────┬─────────┘
+                                   │
+                                   ▼
+                         ┌───────────────────┐
+                         │    MISTRAL API    │
+                         │   Mistral Large   │
+                         └─────────┬─────────┘
+                                   │
+                                   ▼
+                         ┌───────────────────┐
+                         │   AI RESPONSE     │
+                         └─────────┬─────────┘
+                                   │
+                                   ▼
+                         ┌───────────────────┐
+                         │ DISPLAY RESPONSE  │
+                         │  + Save History   │
+                         └───────────────────┘
+</pre>
 
-Each message is stored as a structured object:
+---
 
-```python
+## 🔄 Application Workflow
+
+When a user sends a message, Nova AI follows this pipeline:
+
+<pre>
+User enters message
+        ↓
+Streamlit receives input
+        ↓
+Message added to session history
+        ↓
+System prompt is added
+        ↓
+Conversation context is prepared
+        ↓
+Request sent to Mistral API
+        ↓
+Mistral LLM generates response
+        ↓
+Response displayed to user
+        ↓
+AI response saved to session history
+</pre>
+
+---
+
+## 🧠 Conversation Memory
+
+Nova AI uses **Streamlit Session State** to maintain conversation history during the current session.
+
+Each message is stored as a structured message object.
+
+### User Message
+
+<pre>
 {
     "role": "user",
     "content": "What is RAG?"
 }
-```
+</pre>
 
-Assistant responses are stored similarly:
+### Assistant Message
 
-```python
+<pre>
 {
     "role": "assistant",
     "content": "RAG stands for Retrieval-Augmented Generation..."
 }
-```
+</pre>
 
-The complete conversation is then sent to the LLM for every new request.
+The conversation history is combined with the system prompt and sent to the LLM with every new request.
 
-```text
+### Memory Flow
+
+<pre>
 User Message
-      │
-      ▼
-Add to History
-      │
-      ▼
-Previous Messages
-      │
-      ▼
+     ↓
+Session State
+     ↓
+Previous Conversation
+     ↓
 System Prompt + History
-      │
-      ▼
+     ↓
 Mistral LLM
-      │
-      ▼
+     ↓
 AI Response
-      │
-      ▼
-Save Response
-```
+     ↓
+Session State
+</pre>
 
-> **Note:** This is session-based conversational memory. It is not persistent long-term memory or database-backed memory.
+> **Note:** The current implementation provides session-based conversational memory. It does not use persistent database storage.
 
 ---
 
-# 🎯 System Prompt
+## 🎯 System Prompt
 
-Nova AI uses a system-level instruction to guide the behavior of the assistant.
+Nova AI uses a system-level prompt to control how the assistant behaves.
 
-```text
+<pre>
 You are Nova AI, a helpful, intelligent and professional
 AI assistant.
 
 Give clear, accurate and concise answers.
 Explain technical concepts in a beginner-friendly way.
 Use examples when useful.
-```
+</pre>
 
-The message roles follow the standard conversational structure:
+### Message Roles
 
-```text
-system      → Defines AI behavior
-user        → User's message
-assistant   → Model's previous response
-```
+<pre>
+system
+   ↓
+Defines AI behavior and instructions
 
----
+user
+   ↓
+Contains the user's message
 
-# 🔄 Request Flow
-
-When a user sends a message, the application follows this pipeline:
-
-```text
-1. User enters message
-          ↓
-2. Streamlit receives input
-          ↓
-3. Message is added to session history
-          ↓
-4. System prompt is added
-          ↓
-5. Conversation context is sent to Mistral
-          ↓
-6. Mistral generates response
-          ↓
-7. Response is displayed
-          ↓
-8. Response is stored in chat history
-```
+assistant
+   ↓
+Contains the AI's previous response
+</pre>
 
 ---
 
-# 🛠️ Tech Stack
+## ⚡ Streaming Responses
+
+Nova AI supports progressive response generation to provide a smoother user experience.
+
+Instead of waiting for the complete response to appear at once, responses can be displayed progressively.
+
+<pre>
+User
+ ↓
+Mistral LLM
+ ↓
+Generated Tokens
+ ↓
+Progressive Display
+ ↓
+Complete Response
+</pre>
+
+This creates a more natural conversational experience similar to modern AI chat applications.
+
+---
+
+## 🔐 Secure API Configuration
+
+The Mistral API key is **never hardcoded** into the source code.
+
+### Local Development
+
+Create a `.env` file:
+
+<pre>
+MISTRAL_API_KEY=your_mistral_api_key
+</pre>
+
+The `.env` file is excluded from Git using `.gitignore`.
+
+### Deployment
+
+For the deployed application, the API key is stored securely using **Streamlit Secrets**.
+
+<pre>
+GitHub Repository
+      │
+      ├── app.py
+      ├── requirements.txt
+      ├── README.md
+      └── .gitignore
+           
+      ❌ .env is NOT uploaded
+
+Streamlit Cloud
+      │
+      └── MISTRAL_API_KEY
+          stored as Secret
+</pre>
+
+> ⚠️ Never expose your API key publicly or commit it to GitHub.
+
+---
+
+## 🛠️ Tech Stack
 
 ### Programming Language
 
-* 🐍 Python
-
-### Frontend / UI
-
-* 🎨 Streamlit
-* HTML
-* CSS
+- 🐍 Python
 
 ### Generative AI
 
-* 🤖 Mistral LLM
-* Mistral Python SDK
+- 🤖 Mistral LLM
+- Mistral Python SDK
+- Prompt Engineering
+
+### Frontend / UI
+
+- 🎨 Streamlit
+- HTML
+- CSS
 
 ### Configuration
 
-* 🔐 Python-dotenv
-* Environment Variables
+- 🔐 Python-dotenv
+- Environment Variables
+- Streamlit Secrets
 
-### Development
+### Development & Deployment
 
-* Git
-* GitHub
-* Python Virtual Environment
+- Git
+- GitHub
+- Python Virtual Environment
+- Streamlit Community Cloud
 
 ---
 
-# 📁 Project Structure
+## 📁 Project Structure
 
-```text
+<pre>
 nova-ai-chatbot/
 │
 ├── app.py
 ├── requirements.txt
 ├── .gitignore
-├── README.md
-│
-└── assets/
-    ├── nova-ai-home.png
-    ├── chat-memory.png
-    └── sidebar.png
-```
+└── README.md
+</pre>
 
-> `.env` is intentionally excluded from the repository using `.gitignore`.
+### `.gitignore`
+
+<pre>
+.env
+.venv/
+__pycache__/
+</pre>
+
+The `.env` file is intentionally excluded to protect the Mistral API key.
 
 ---
 
-# ⚙️ Installation & Setup
+## ⚙️ Installation & Setup
 
-## 1. Clone the Repository
+### 1. Clone the Repository
 
-```bash
+<pre>
 git clone https://github.com/LakshayTandon02/nova-ai-chatbot.git
+</pre>
+
+Navigate into the project:
+
+<pre>
 cd nova-ai-chatbot
-```
+</pre>
 
-## 2. Create a Virtual Environment
+### 2. Create a Virtual Environment
 
-### Windows
+#### Windows
 
-```bash
+<pre>
 python -m venv .venv
 .venv\Scripts\activate
-```
+</pre>
 
-### macOS / Linux
+#### macOS / Linux
 
-```bash
+<pre>
 python3 -m venv .venv
 source .venv/bin/activate
-```
+</pre>
 
----
+### 3. Install Dependencies
 
-## 3. Install Dependencies
-
-```bash
+<pre>
 pip install -r requirements.txt
-```
+</pre>
 
----
-
-## 4. Configure Mistral API Key
+### 4. Configure API Key
 
 Create a `.env` file in the project root:
 
-```env
+<pre>
 MISTRAL_API_KEY=your_mistral_api_key
-```
+</pre>
 
-⚠️ **Never commit your API key to GitHub.**
+Do not upload this file to GitHub.
 
-The `.gitignore` file already excludes `.env`.
+### 5. Run the Application
 
----
-
-## 5. Run the Application
-
-```bash
+<pre>
 streamlit run app.py
-```
+</pre>
 
 The application will open in your browser.
 
 ---
 
-# 🔐 Environment Variables
+## 📦 Requirements
 
-| Variable          | Description                               |
-| ----------------- | ----------------------------------------- |
-| `MISTRAL_API_KEY` | API key used to authenticate with Mistral |
+Core dependencies used in the project:
 
-Example:
+<pre>
+streamlit
+mistralai
+python-dotenv
+</pre>
 
-```env
-MISTRAL_API_KEY=xxxxxxxxxxxxxxxx
-```
+Install all dependencies using:
+
+<pre>
+pip install -r requirements.txt
+</pre>
 
 ---
 
-# 💡 Example Conversations
+## 💡 Example Conversation
 
-### Example 1 — General Question
+### User
 
-```text
-User:
-Explain Large Language Models.
+<pre>
+Explain what an LLM is.
+</pre>
 
-Nova AI:
-An LLM is a machine learning model trained on
-large amounts of text...
-```
+### Nova AI
 
-### Example 2 — Conversational Context
+<pre>
+An LLM (Large Language Model) is a machine learning
+model trained on large amounts of text data to understand
+and generate human-like language.
+</pre>
 
-```text
+---
+
+## 🧠 Conversation Context Example
+
+<pre>
 User:
 My name is Lakshay.
 
@@ -366,67 +444,70 @@ What is my name?
 
 Nova AI:
 Your name is Lakshay.
-```
+</pre>
 
-This demonstrates the application's session-based conversation memory.
+This demonstrates the application's session-based conversational context.
 
 ---
 
-# 📊 Core Concepts Learned
+## 🧩 Core Concepts Learned
 
-This project was built to understand the fundamentals behind modern LLM applications:
+This project helped build a practical understanding of:
 
-```text
+<pre>
 Python
-  ↓
+   ↓
 API Integration
-  ↓
+   ↓
 LLM
-  ↓
+   ↓
 Prompt Engineering
-  ↓
+   ↓
 System Prompts
-  ↓
+   ↓
 Message Roles
-  ↓
+   ↓
 Conversation Memory
-  ↓
+   ↓
 Session State
-  ↓
+   ↓
 Streaming
-  ↓
+   ↓
 GenAI Application
-```
+   ↓
+Cloud Deployment
+</pre>
 
 ---
 
-# 🚀 Future Improvements
+## 🚀 Future Improvements
 
 Planned improvements include:
 
-* [ ] 🌡️ Adjustable temperature
-* [ ] 📊 Token and usage tracking
-* [ ] 📥 Export conversations
-* [ ] 💾 Persistent chat history
-* [ ] 🔐 Authentication
-* [ ] 📄 PDF document support
-* [ ] 🔎 Retrieval-Augmented Generation (RAG)
-* [ ] 🧠 Vector database integration
-* [ ] 🛠️ Tool calling
-* [ ] 🤖 Agentic AI capabilities
+- [ ] 📄 PDF document support
+- [ ] 🔎 Retrieval-Augmented Generation (RAG)
+- [ ] 🧮 Embeddings
+- [ ] 🗃️ Vector Database
+- [ ] 📚 Document-based Question Answering
+- [ ] 💾 Persistent Chat History
+- [ ] 👤 User Authentication
+- [ ] 📊 Token and Usage Tracking
+- [ ] 📥 Chat Export
+- [ ] 🛠️ Tool Calling
+- [ ] 🤖 AI Agents
+- [ ] 🔗 LangGraph Integration
+- [ ] 🔌 MCP Integration
 
 ---
 
-# 🎓 Learning Journey
+## 🎓 Generative AI Learning Roadmap
 
-This project represents the first step in my Generative AI learning journey.
+Nova AI is the first step in a broader Generative AI learning journey.
 
-The planned progression is:
-
-```text
+<pre>
 LLM API
    ↓
-Chatbot
+Conversational Chatbot
    ↓
 RAG
    ↓
@@ -443,33 +524,66 @@ LangGraph
 MCP
    ↓
 Multi-Agent Systems
-```
+</pre>
 
 ---
 
-# 👨‍💻 Author
+## 📊 Project Highlights
+
+<pre>
+🤖 LLM-Powered Application
+        +
+💬 Conversational Interface
+        +
+🧠 Session-Based Memory
+        +
+🎯 Prompt Engineering
+        +
+⚡ Streaming Responses
+        +
+🔐 Secure API Management
+        +
+☁️ Cloud Deployment
+</pre>
+
+---
+
+## 🌐 Deployment
+
+Nova AI is deployed using **Streamlit Community Cloud**.
+
+### 🚀 Live Application
+
+**[Open Nova AI](https://nova-ai-chatbot-he44a355zge2apdjbzwvrm.streamlit.app/)**
+
+### 💻 Source Code
+
+**[GitHub Repository](https://github.com/LakshayTandon02/nova-ai-chatbot)**
+
+---
+
+## 👨‍💻 Author
 
 ### Lakshay Tandon
 
-Computer Science Engineer | AI / ML & Generative AI Enthusiast
+**Computer Science Engineer | AI/ML & Generative AI Enthusiast**
 
-Building projects around:
+Interested in:
 
-* 🤖 Artificial Intelligence
-* 🧠 Machine Learning
-* ✨ Generative AI
-* 🔗 LLM Applications
-* 📚 RAG Systems
-* 🛠️ AI Agents
+- 🤖 Artificial Intelligence
+- 🧠 Machine Learning
+- ✨ Generative AI
+- 🔗 Large Language Models
+- 📚 RAG Systems
+- 🛠️ AI Agents
+- 📊 Data Science
 
 ---
 
-# ⭐ Support
+## ⭐ Support
 
 If you found this project useful or interesting, consider giving the repository a ⭐.
 
 <p align="center">
-
-**Built with Python • Streamlit • Mistral AI**
-
+  <strong>Built with 🐍 Python • 🎨 Streamlit • 🤖 Mistral AI</strong>
 </p>
