@@ -2,6 +2,7 @@ import os
 import streamlit as st
 from dotenv import load_dotenv
 from mistralai.client import Mistral
+import numpy as np 
 
 # -----------------------------
 # Configuration
