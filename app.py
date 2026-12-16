@@ -7,9 +7,7 @@ import streamlit as st
 from dotenv import load_dotenv
 from groq import Groq
 
-# ==========================================
-# CONFIGURATION
-# ==========================================
+
 
 load_dotenv()
 
@@ -29,9 +27,7 @@ if not API_KEY:
 
 client = Groq(api_key=API_KEY)
 
-# ==========================================
-# AI PERSONAS
-# ==========================================
+
 
 PERSONAS = {
     "Nova": (
@@ -64,9 +60,6 @@ PERSONAS = {
     )
 }
 
-# ==========================================
-# SESSION STATE
-# ==========================================
 
 if "chats" not in st.session_state:
     first_id = str(uuid.uuid4())
@@ -98,9 +91,7 @@ def new_chat():
     st.session_state.active_chat = chat_id
 
 
-# ==========================================
-# PREMIUM UI
-# ==========================================
+
 
 st.markdown("""
 <style>
@@ -274,9 +265,6 @@ hr {
 """, unsafe_allow_html=True)
 
 
-# ==========================================
-# SIDEBAR
-# ==========================================
 
 with st.sidebar:
 
@@ -350,9 +338,6 @@ with st.sidebar:
     st.caption("Nova AI • Version 2.0")
 
 
-# ==========================================
-# ACTIVE CHAT
-# ==========================================
 
 active_chat = st.session_state.chats[
     st.session_state.active_chat
@@ -361,9 +346,6 @@ active_chat = st.session_state.chats[
 messages = active_chat["messages"]
 
 
-# ==========================================
-# HEADER / WELCOME SCREEN
-# ==========================================
 
 if not messages:
 
@@ -408,9 +390,6 @@ else:
     st.caption(f"Assistant: {st.session_state.persona}")
 
 
-# ==========================================
-# CHAT HISTORY
-# ==========================================
 
 for message in messages:
 
@@ -418,9 +397,7 @@ for message in messages:
         st.markdown(message["content"])
 
 
-# ==========================================
-# DOWNLOAD CHAT
-# ==========================================
+
 
 if messages:
 
@@ -437,9 +414,6 @@ if messages:
     )
 
 
-# ==========================================
-# USER INPUT
-# ==========================================
 
 user_input = st.chat_input("Message Nova AI...")
 
@@ -498,9 +472,7 @@ if user_input:
             st.caption(f"Error: {str(error)}")
 
 
-# ==========================================
-# FOOTER
-# ==========================================
+
 
 st.markdown("""
 <div class="footer">
